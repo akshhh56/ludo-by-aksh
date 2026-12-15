@@ -8,9 +8,7 @@
   "display": "standalone",
   "display_override": [
     "standalone",
-    "fullscreen",
-    "minimal-ui",
-    "window-controls-overlay"
+    "minimal-ui"
   ],
   "orientation": "portrait",
   "lang": "en",
