@@ -1,0 +1,19 @@
+{
+  "name": "Ludo by Aksh",
+  "short_name": "Ludo Aksh",
+  "description": "Botanical pastel Ludo by Aksh with online rooms, real-time color locking, 45s timer, and live chat.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#091513",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%230d2420'/%3E%3Ccircle cx='66' cy='66' r='22' fill='%23f472b6'/%3E%3Ccircle cx='126' cy='66' r='22' fill='%23a78bfa'/%3E%3Ccircle cx='66' cy='126' r='22' fill='%23fbbf24'/%3E%3Ccircle cx='126' cy='126' r='22' fill='%2334d399'/%3E%3Ccircle cx='96' cy='96' r='20' fill='%23ffffff'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
